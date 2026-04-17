@@ -1,0 +1,28 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# STM32 / CMake
+firmware/Build/
+firmware/build/
+firmware/cmake-build-*/
+firmware/.cache/
+
+# ROS catkin (if rebuilt inside repo)
+ros_ws/build/
+ros_ws/devel/
+ros_ws/install/
+ros_ws/logs/
+ros_ws/.catkin_workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# MATLAB autosave
+*.asv

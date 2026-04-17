@@ -1,0 +1,2 @@
+dt_min_s,dt_mean_s,dt_std_s,dt_max_s,nominal_dt_s,jitter_std_vs_nominal,n_intervals
+0.004974,0.00500001041666667,1.20048190250642e-05,0.00501699999999999,0.005,1.20048190250642e-05,96

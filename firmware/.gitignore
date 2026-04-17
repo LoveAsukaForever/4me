@@ -1,0 +1,60 @@
+# ==== IDE ====
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/httpRequests/
+.idea/caches/
+.idea/libraries/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+
+# VSCode local settings
+.vscode/
+
+# ==== CMake / CLion build artifacts ====
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+Testing/
+_deps/
+
+# ==== Generic build outputs ====
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.elf
+*.axf
+*.out
+*.hex
+*.bin
+*.map
+*.lst
+*.srec
+
+# ==== Local rosserial regen deps (optional; see ThirdParty/ros_lib/README.md) ====
+.genmsg_tmp/
+.std_msgs_tmp/
+.rosserial_upstream/
+
+# ==== Logs / temp ====
+*.log
+*.tmp
+*.swp
+*.bak
+*~
+
+# ==== OS files ====
+.DS_Store
+Thumbs.db
+desktop.ini
